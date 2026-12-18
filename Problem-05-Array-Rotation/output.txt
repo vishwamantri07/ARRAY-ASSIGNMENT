@@ -1,0 +1,2 @@
+Left rotated: 3 4 5 1 2
+Right rotated: 4 5 1 2 3
